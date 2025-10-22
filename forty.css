@@ -1,0 +1,137 @@
+*{
+    font-family: "Dancing Script", cursive;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* body{
+    background-image: url(./images/jujutsu.jpg);
+    background-repeat: no-repeat;
+    /* background-position-x: left;
+    background-position-y: center; */
+    /* background-size: cover;
+    height: 100vh;
+} */ 
+
+main{
+    display: grid;
+    grid-template-columns: 40% 20% 40%;
+    grid-template-rows: 320px 320px 320px;
+}
+
+main>#art1{
+    background-image: url(./images/forty-1.jpg);
+     background-repeat: no-repeat;
+     background-size: cover;
+}
+main>#art2{
+    background-image: url(./images/forty-2.jpg);
+    grid-column-start: span 2;
+    background-repeat: no-repeat;
+     background-size: cover;
+}
+main>#art3{
+    background-image: url(./images/forty-3.jpg);
+    grid-column-start: span 2;
+     background-repeat: no-repeat;
+     background-size: cover;
+}
+main>#art4{
+    background-image: url(./images/forty-4.jpg);
+    background-repeat: no-repeat;
+     background-size: cover;
+}
+main>#art5{
+    background-image: url(./images/forty-5.jpg);
+    background-repeat: no-repeat;
+     background-size: cover;
+}
+main>#art6{
+    background-image: url(./images/forty-6.jpg);
+    grid-column-start: span 2;
+    background-repeat: no-repeat;
+     background-size: cover;
+}
+
+main>#art1>div{
+    background-color: #7ac0d9e7;
+    height: 100%;
+    transition: 1s;
+}
+main>#art1>div:hover{
+    background-color: transparent;
+}
+
+main>#art2>div{
+    background-color: #8f87c2de;
+    height: 100%;
+    transition: 1s;
+}
+main>#art2>div:hover{
+    background-color: transparent;
+}
+
+main>#art3>div{
+    background-color: #e5928add;
+    height: 100%;
+    transition: 1s;
+}
+main>#art3>div:hover{
+    background-color: transparent;
+}
+
+main>#art4>div{
+    background-color:#d3a883ea;
+    height: 100%;
+    transition: 1s;
+}
+main>#art4>div:hover{
+    background-color: transparent;
+}
+
+main>#art5>div{
+    background-color: #7ac0d9e7;
+    height: 100%;
+    transition: 1s;
+}
+main>#art5>div:hover{
+    background-color: transparent;
+}
+
+main>#art6>div{
+    background-color: #8fc3a7d9;
+    height: 100%;
+    transition: 1s;
+}
+main>#art6>div:hover{
+    background-color: transparent;
+}
+
+main>article>div{
+    display: flex;
+    align-items: center;
+    /* padding-left: 30px; */
+}
+
+main>article>div>div{
+    /* background-color: blue; */
+    margin-left: 30px;
+    color: white;
+}
+
+main>article>div>div>h3{
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+main>article >div>div>hr{
+    height: 2px;
+    background-color: white;
+    margin-bottom: 15px;
+    border: none;
+}
+
+main>article >div>div>p{
+    text-transform: uppercase;
+}
